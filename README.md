@@ -7,10 +7,10 @@
 A complete, original kart racer in **one static file** — no build step, no
 external assets, no downloads. Eight racers, three laps, one sunset.
 
-![Menu](screenshots/01-menu.png)
-![Final lap boost](screenshots/02-final-lap-boost.png)
-![Purple drift](screenshots/03-purple-drift.png)
-![Champion](screenshots/04-champion.png)
+![Menu](screenshots/01-menu.jpg)
+![Final lap boost](screenshots/02-final-lap-boost.jpg)
+![Purple drift](screenshots/03-purple-drift.jpg)
+![Champion](screenshots/04-champion.jpg)
 
 ## Run it
 
