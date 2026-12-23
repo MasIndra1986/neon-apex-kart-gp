@@ -1,3 +1,10 @@
+// Neon Apex Kart GP — Sunset Bay Grand Prix
+// 8 racers (you + 7 AI rivals), 3 laps, Sunset Bay coastal circuit.
+// Drift-boost tiers, item warfare, AI rivals with racing lines, minimap, confetti finish.
+// Controls: Arrows/WASD drive, SHIFT or SPACE drift, ENTER/E/X use item, P pause, M mute.
+const ENTRY_TITLE = "Neon Apex Kart GP — Sunset Bay Grand Prix";
+void ENTRY_TITLE;
+
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
