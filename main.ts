@@ -1,9 +1,27 @@
-// Neon Apex Kart GP — Sunset Bay Grand Prix
-// 8 racers (you + 7 AI rivals), 3 laps, Sunset Bay coastal circuit.
-// Drift-boost tiers, item warfare, AI rivals with racing lines, minimap, confetti finish.
-// Controls: Arrows/WASD drive, SHIFT or SPACE drift, ENTER/E/X use item, P pause, M mute.
-const ENTRY_TITLE = "Neon Apex Kart GP — Sunset Bay Grand Prix";
-void ENTRY_TITLE;
+// Neon Apex Kart GP — entrypoint.
+const DOSSIER = {
+  title: "Neon Apex Kart GP — Sunset Bay Grand Prix",
+  genre: "kart racer (pseudo-3D, canvas, one static file, zero external assets)",
+  play: "Open index.html in any desktop or mobile browser, or run: node main.ts --serve",
+  race: "8 racers (you + 7 AI rivals), 3 laps, Sunset Bay coastal circuit",
+  systems: [
+    "Drift-boost tiers: hold SHIFT while steering, blue -> orange -> purple sparks, release to boost",
+    "Item warfare from ? boxes: TURBO, BANANA, homing SHELL, STAR, LIGHTNING",
+    "AI rivals with racing lines, banana dodging, spin-outs and gentle rubber-banding",
+    "Kart-to-kart contact, off-road slowdown, roadside collisions, centrifugal curve force",
+    "Countdown lights, lap timing with best lap, live position, minimap, finish standings + confetti",
+    "Synthesized WebAudio engine hum and effects (no audio files), mute with M",
+    "Menu with kart colour picker and Rookie/Pro/Legend rival difficulty, pause, touch controls",
+  ],
+  controls: "Arrows/WASD drive, SHIFT or SPACE drift, ENTER/E/X use item, P pause, M mute, R race again",
+  screenshots: [
+    "screenshots/01-menu.png",
+    "screenshots/02-final-lap-boost.png",
+    "screenshots/03-purple-drift.png",
+    "screenshots/04-champion.png",
+  ],
+};
+void DOSSIER;
 
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
